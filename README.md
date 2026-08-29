@@ -1,5 +1,6 @@
-Hello everyone 😀👋
-Welcome to my GitHub profile — think of it as a **Roblox obby** but with code.  <br>You win if you reach the end without rage-quitting. 😤<br><br>- 🎮 Main quest: Become a dev that doesn't break production.  <br>- 🧪 Side quest: Understand my own code from last week.  <br>- 💀 Minecraft experience: Died to a baby zombie while holding a netherite sword. Skill issue.<br><br>When I'm not debugging, I'm either:<br>> Building redstone computers in Minecraft  <br>> or making lag-free games in Roblox (okay, *almost* lag-free).<br><br>✨ Daily reminder:  <br>"Not all heroes wear capes — some wear a creeper face hoodie and pray to Notch."<br>
+Hai everyone 
+Wellcome to my github profile, i randomly post my coding project in my github 
+my project just for fun
 
 
 ## 🌐 Socials:
